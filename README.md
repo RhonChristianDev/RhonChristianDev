@@ -3,12 +3,20 @@
 ## About me
 
 Hi, I'm **Rhon Christian**, a full stack web, software and mobile developer.
-I'm also the founder of **PLOUTORA**, my own startup.
+Right now I'm working on **PLOUTORA**, a point-of-sale system that keeps small shops selling even when the internet drops.
 
 <img src="./assets/roles.svg" width="100%" alt="Full stack web dev, software dev, mobile dev">
 
 ## What I'm building
 
-<img src="./assets/ploutora.svg" width="100%" alt="PLOUTORA, my startup, founded by Rhon Christian">
+<img src="./assets/ploutora.svg" width="100%" alt="PLOUTORA, in development. Offline-first point of sale for small businesses in the Philippines.">
 
-<!-- Add one sentence here about what PLOUTORA does, and a link to its website. -->
+Many small shops still track sales and stock in notebooks, and cloud-only POS apps can stop working when the connection drops. PLOUTORA is made of two connected products that solve this:
+
+| | PPOS | PLOUTORA Cloud |
+|---|---|---|
+| **What it is** | Point-of-sale app for Windows and Android | Web app for business owners |
+| **What it does** | Checkout, barcodes, receipts and a customer display, with or without internet | Branches, POS devices, product catalog and sales in one place |
+| **Built with** | C#, .NET MAUI, SQLite | Angular, TypeScript, Supabase, Cloudflare |
+
+**Status:** 🚧 In development. The working prototype covers checkout, receipts, device pairing and sales upload. Product and stock sync is still being tested.
