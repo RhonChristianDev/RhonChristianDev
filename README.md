@@ -31,5 +31,5 @@ Many small shops still track sales and stock in notebooks, and cloud-only POS ap
 </p>
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=RhonChristianDev&show_icons=true&theme=tokyonight&count_private=true" />
+  <img width="820" src="./github-metrics.svg" />
 </p>
