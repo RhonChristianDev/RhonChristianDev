@@ -20,3 +20,16 @@ Many small shops still track sales and stock in notebooks, and cloud-only POS ap
 | **Built with** | C#, .NET MAUI, SQLite | Angular, TypeScript, Supabase, Cloudflare |
 
 **Status:** 🚧 In development. The working prototype covers checkout, receipts, device pairing and sales upload. Product and stock sync is still being tested.
+
+<p align="center">
+  <img width="400" height="200" src="https://streak-stats.demolab.com?user=RhonChristianDev&theme=tokyonight" />
+  <img width="400" height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RhonChristianDev&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img width="820" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=RhonChristianDev&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=RhonChristianDev&show_icons=true&theme=tokyonight&count_private=true" />
+</p>
